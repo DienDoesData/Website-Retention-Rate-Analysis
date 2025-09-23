@@ -1,5 +1,5 @@
 # E-Commerce Funnel & Retention Analysis 
-This project highlights customer retention patterns and conversion funnel performance, providing data-driven insights to guide strategic decision-making for the e-commerce business
+This project highlights customer retention patterns and conversion funnel performance, providing data-driven insights to guide strategic decision-making for the e-commerce business.
 
 The goal of this project is to turn raw user activity logs into business metrics to evaluate how well the site converts visitors into customers and how well it retains them over time.
 ## Tools Used
